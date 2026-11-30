@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ApplyReady — job-application prep</title>
+    <meta
+      name="description"
+      content="ApplyReady helps you tailor your resume bullets, score your match, prep interview answers, and draft a cover letter."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='4' y='4' width='40' height='40' rx='10' fill='%2317203a'/%3E%3Cpath d='M15 25.5 21.5 32 33 17' fill='none' stroke='%23d9a92f' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- ======================= Header / nav ======================= -->
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#/home" aria-label="ApplyReady home">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="3" y="3" width="42" height="42" rx="11" fill="#17203a" />
+            <rect x="3" y="3" width="42" height="42" rx="11" fill="none" stroke="#d9a92f" stroke-width="2" />
+            <path d="M14.5 25.5 21.5 32.5 34 16.5" fill="none" stroke="#d9a92f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="36.5" cy="36.5" r="2.4" fill="#f4ead2" />
+          </svg>
+          <span class="brand-name">Apply<em>Ready</em></span>
+        </a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#/home" data-nav="home">Home</a>
+          <a href="#/studio" data-nav="studio">Prep studio</a>
+          <a href="#/features" data-nav="features">Features</a>
+          <a class="nav-cta" href="#/studio">Start prepping</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ======================= VIEW: Home ======================= -->
+    <div data-view="home">
+      <section class="hero" id="top">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1>Get your application <span class="gold">ready.</span></h1>
+            <p class="lede">
+              Paste a job post and your resume bullets. ApplyReady tailors them,
+              scores your match, and preps you for the interview.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="#/studio">Start prepping</a>
+            </div>
+            <div id="mode-banner" class="banner" hidden></div>
+            <p id="device-status" class="status"></p>
+          </div>
+
+          <figure class="hero-art" aria-label="Illustration: a finished application — resume, match score, interview prep, cover letter">
+            <svg viewBox="0 0 560 420" role="img">
+              <defs>
+                <linearGradient id="docGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fffdf7" />
+                  <stop offset="1" stop-color="#f7efdb" />
+                </linearGradient>
+                <linearGradient id="washGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f4ead2" />
+                  <stop offset="1" stop-color="#e9dfc6" />
+                </linearGradient>
+                <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="7" />
+                </filter>
+              </defs>
+
+              <!-- backdrop -->
+              <rect x="30" y="26" width="500" height="360" rx="28" fill="url(#washGrad)" />
+              <circle cx="468" cy="84" r="52" fill="#d9a92f" opacity="0.20" />
+              <circle cx="86" cy="330" r="66" fill="#17203a" opacity="0.07" />
+              <g fill="#b98a1e" opacity="0.35">
+                <circle cx="70" cy="70" r="3" /><circle cx="98" cy="70" r="3" /><circle cx="126" cy="70" r="3" />
+                <circle cx="70" cy="98" r="3" /><circle cx="98" cy="98" r="3" /><circle cx="126" cy="98" r="3" />
+              </g>
+
+              <!-- sparkles -->
+              <g fill="#d9a92f">
+                <path d="M452 150 l4.5 11 11 4.5 -11 4.5 -4.5 11 -4.5 -11 -11 -4.5 11 -4.5 z" />
+                <path d="M96 196 l3.4 8.4 8.4 3.4 -8.4 3.4 -3.4 8.4 -3.4 -8.4 -8.4 -3.4 8.4 -3.4 z" opacity="0.8" />
+                <path d="M500 268 l3 7.4 7.4 3 -7.4 3 -3 7.4 -3 -7.4 -7.4 -3 7.4 -3 z" opacity="0.65" />
+              </g>
+
+              <!-- ground shadows -->
+              <ellipse cx="252" cy="356" rx="118" ry="12" fill="#17203a" opacity="0.14" filter="url(#soft)" />
+              <ellipse cx="428" cy="150" rx="66" ry="9" fill="#17203a" opacity="0.12" filter="url(#soft)" />
+              <ellipse cx="140" cy="330" rx="62" ry="9" fill="#17203a" opacity="0.12" filter="url(#soft)" />
+
+              <!-- resume document -->
+              <g transform="rotate(-2 250 210)">
+                <path d="M168 62 h138 l34 34 v248 a10 10 0 0 1 -10 10 h-162 a10 10 0 0 1 -10 -10 v-272 a10 10 0 0 1 10 -10 z" fill="url(#docGrad)" stroke="#17203a" stroke-width="2" />
+                <path d="M306 62 l34 34 h-34 z" fill="#f4ead2" stroke="#17203a" stroke-width="2" stroke-linejoin="round" />
+                <rect x="182" y="86" width="76" height="13" rx="6.5" fill="#17203a" />
+                <rect x="182" y="114" width="128" height="7" rx="3.5" fill="#c9bfa5" />
+                <rect x="182" y="133" width="128" height="7" rx="3.5" fill="#c9bfa5" />
+                <rect x="182" y="168" width="48" height="9" rx="4.5" fill="#d9a92f" />
+                <rect x="182" y="192" width="128" height="7" rx="3.5" fill="#c9bfa5" />
+                <rect x="182" y="211" width="112" height="7" rx="3.5" fill="#c9bfa5" />
+                <rect x="182" y="230" width="120" height="7" rx="3.5" fill="#c9bfa5" />
+                <rect x="182" y="265" width="48" height="9" rx="4.5" fill="#d9a92f" />
+                <rect x="182" y="289" width="128" height="7" rx="3.5" fill="#c9bfa5" />
+                <rect x="182" y="308" width="96" height="7" rx="3.5" fill="#c9bfa5" />
+                <!-- gold seal with ribbon -->
+                <g>
+                  <path d="M292 316 l10 22 8 -12 8 10 4 -22 z" fill="#b3261e" opacity="0.85" />
+                  <circle cx="308" cy="306" r="17" fill="#d9a92f" stroke="#b98a1e" stroke-width="2.5" />
+                  <circle cx="308" cy="306" r="11.5" fill="none" stroke="#fff7e0" stroke-width="1.6" />
+                  <path d="M301.5 306.5 l4.5 4.5 8.5 -9.5" fill="none" stroke="#fff7e0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+              </g>
+
+              <!-- floating score card -->
+              <g transform="rotate(2 428 108)">
+                <rect x="356" y="52" width="144" height="112" rx="14" fill="#fffdf7" stroke="#17203a" stroke-width="2" />
+                <circle cx="404" cy="108" r="30" fill="none" stroke="#e3d9c3" stroke-width="8" />
+                <circle cx="404" cy="108" r="30" fill="none" stroke="#0e7a4a" stroke-width="8" stroke-linecap="round" stroke-dasharray="162 189" transform="rotate(-90 404 108)" />
+                <text x="404" y="117" text-anchor="middle" class="svg-score">86</text>
+                <rect x="448" y="82" width="36" height="9" rx="4.5" fill="#0e7a4a" />
+                <rect x="448" y="103" width="36" height="9" rx="4.5" fill="#d9a92f" />
+                <rect x="448" y="124" width="36" height="9" rx="4.5" fill="#b3261e" opacity="0.75" />
+              </g>
+
+              <!-- floating envelope card -->
+              <g transform="rotate(-3 138 292)">
+                <rect x="66" y="248" width="144" height="92" rx="12" fill="#17203a" />
+                <path d="M74 258 l64 44 64 -44" fill="none" stroke="#d9a92f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M74 332 l46 -34 M202 332 l-46 -34" stroke="#d9a92f" stroke-width="2.2" opacity="0.55" stroke-linecap="round" />
+                <circle cx="196" cy="262" r="7" fill="#d9a92f" />
+              </g>
+
+              <!-- floating question bubble -->
+              <g transform="rotate(1.5 424 300)">
+                <path d="M356 252 h136 a12 12 0 0 1 12 12 v52 a12 12 0 0 1 -12 12 h-88 l-26 22 v-22 h-22 a12 12 0 0 1 -12 -12 v-52 a12 12 0 0 1 12 -12 z" fill="#fffdf7" stroke="#17203a" stroke-width="2" />
+                <rect x="368" y="272" width="112" height="8" rx="4" fill="#c9bfa5" />
+                <rect x="368" y="292" width="88" height="8" rx="4" fill="#c9bfa5" />
+                <circle cx="482" cy="296" r="10" fill="#d9a92f" />
+                <text x="482" y="301.5" text-anchor="middle" class="svg-q">?</text>
+              </g>
+            </svg>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wrap home-cards">
+        <a class="home-card home-card-wide" href="#/studio">
+          <h2>The prep studio</h2>
+          <p>Four steps, in order:</p>
+          <ol class="home-steps">
+            <li>Tailor my bullets</li>
+            <li>Match score</li>
+            <li>Interview prep</li>
+            <li>Cover-letter draft</li>
+          </ol>
+          <span class="home-go">Open the studio →</span>
+        </a>
+        <a class="home-card" href="#/features">
+          <h2>Features</h2>
+          <p>What the app does, in three lines.</p>
+          <span class="home-go">See features →</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- ======================= VIEW: Prep studio ======================= -->
+    <div data-view="studio" hidden>
+      <main class="wrap" id="tool">
+        <div class="section-head">
+          <p class="eyebrow">The prep studio</p>
+          <h2>Four steps.</h2>
+        </div>
+
+        <section class="card inputs-card" id="inputs">
+          <h3>Your materials</h3>
+          <label>
+            Job title
+            <input id="job-title" type="text" placeholder="e.g. Support Specialist" />
+          </label>
+          <label>
+            Job description
+            <textarea id="job-text" rows="7" placeholder="Paste the job post here…"></textarea>
+          </label>
+          <label>
+            Your resume bullets
+            <textarea id="bullets" rows="7" placeholder="One bullet per line…"></textarea>
+          </label>
+          <p class="hint">Saved only in this browser.</p>
+        </section>
+
+        <div class="steps-grid">
+          <section class="card step" id="step-tailor">
+            <div class="step-head">
+              <span class="step-num device-num">1</span>
+              <h3>Tailor my bullets</h3>
+            </div>
+            <p>Rewrites your bullets to fit the job post.</p>
+            <label class="toggle">
+              <input type="checkbox" id="tailor-cloud-optin" />
+              If this step can't run here, use the cloud instead
+            </label>
+            <button class="btn-run" data-run="tailor">Tailor bullets</button>
+            <div class="result" hidden>
+              <span class="badge"></span>
+              <pre class="output"></pre>
+              <button class="copy" data-copy="tailor">Copy</button>
+            </div>
+            <p class="error" hidden></p>
+          </section>
+
+          <section class="card step" id="step-match">
+            <div class="step-head">
+              <span class="step-num cloud-num">2</span>
+              <h3>Match score</h3>
+            </div>
+            <p>See which requirements you meet, partly meet, or miss.</p>
+            <button class="btn-run" data-run="match">Score my match</button>
+            <div class="result" hidden>
+              <span class="badge"></span>
+              <div class="output"></div>
+            </div>
+            <p class="error" hidden></p>
+          </section>
+
+          <section class="card step" id="step-interview">
+            <div class="step-head">
+              <span class="step-num cloud-num">3</span>
+              <h3>Interview prep</h3>
+            </div>
+            <p>Likely questions, built from your gaps. Run step 2 first.</p>
+            <button class="btn-run" data-run="interview">Prepare questions</button>
+            <div class="result" hidden>
+              <span class="badge"></span>
+              <pre class="output"></pre>
+              <button class="copy" data-copy="interview">Copy</button>
+            </div>
+            <p class="error" hidden></p>
+          </section>
+
+          <section class="card step" id="step-cover">
+            <div class="step-head">
+              <span class="step-num device-num">4</span>
+              <h3>Cover-letter draft</h3>
+            </div>
+            <p>A short draft built from your bullets.</p>
+            <button class="btn-run" data-run="cover">Draft cover letter</button>
+            <div class="result" hidden>
+              <span class="badge"></span>
+              <pre class="output"></pre>
+              <button class="copy" data-copy="cover">Copy</button>
+            </div>
+            <p class="error" hidden></p>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- ======================= VIEW: Features ======================= -->
+    <div data-view="features" hidden>
+      <section class="wrap features" id="features">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Simple on purpose.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="3" /><path d="M16 24h10M22 18l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            <h3>Match score</h3>
+            <p>Every requirement marked met, partial, or missing.</p>
+          </article>
+
+          <article class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 10h24v28H12z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" /><path d="M18 19h12M18 25h12M18 31h7" stroke="currentColor" stroke-width="3" stroke-linecap="round" /></svg>
+            <h3>Prep from your gaps</h3>
+            <p>Interview questions built on what you're missing.</p>
+          </article>
+
+          <article class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="7" fill="none" stroke="currentColor" stroke-width="3" /><path d="M10 41c2.5-7 7.7-10.5 14-10.5S35.5 34 38 41" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" /><path d="M8 8l32 32" stroke="currentColor" stroke-width="3" stroke-linecap="round" /></svg>
+            <h3>No account</h3>
+            <p>Open it and start. Nothing to sign up for.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================= Footer ======================= -->
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="3" y="3" width="42" height="42" rx="11" fill="#f4ead2" />
+            <path d="M14.5 25.5 21.5 32.5 34 16.5" fill="none" stroke="#17203a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="36.5" cy="36.5" r="2.4" fill="#d9a92f" />
+          </svg>
+          <div>
+            <p class="footer-name">Apply<em>Ready</em></p>
+            <p class="footer-tag">Job-application prep, made simple.</p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#/home">Home</a>
+          <a href="#/studio">Prep studio</a>
+          <a href="#/features">Features</a>
+        </nav>
+        <p class="footer-legal">Open source under Apache-2.0.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
